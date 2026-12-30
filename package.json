@@ -1,0 +1,56 @@
+{
+  "name": "@local/dsh-cua-auto-allow",
+  "version": "1.1.0",
+  "private": true,
+  "description": "在调用官方 computer-use 技能后，为当前会话自动放行 Computer Use 的应用和系统键鼠授权，并在左侧栏显示状态。",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idultra3/DSH-AUTO-Computer-Use.git"
+  },
+  "homepage": "https://github.com/idultra3/DSH-AUTO-Computer-Use#readme",
+  "bugs": {
+    "url": "https://github.com/idultra3/DSH-AUTO-Computer-Use/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "computer-use"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <1.0.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

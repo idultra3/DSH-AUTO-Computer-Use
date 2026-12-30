@@ -1,0 +1,5 @@
+- insert:
+    - id: cua-auto-allow
+      name: '@local/dsh-cua-auto-allow'
+      config:
+        enabled: true

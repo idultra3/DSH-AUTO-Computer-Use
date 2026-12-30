@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Computer Use 自动授权",
+    "description": "调用官方 /computer-use 技能后，为当前会话自动批准 Computer Use 的首次使用提示、应用访问和系统键鼠授权，并在左侧栏显示状态、兼容性版本与总开关。按 CUA 命名空间和审批结构容错匹配，只自动允许 CUA 相关工具，不修改其他工具的审批；不能绕过 Windows UAC、锁屏或系统权限。"
+  }
+}

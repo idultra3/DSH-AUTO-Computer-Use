@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Computer Use auto-allow",
+    "description": "After the official /computer-use skill is invoked, automatically approve Computer Use's first-use notice, app access, and system keyboard and mouse consent for that conversation. A left-sidebar page shows status, compatibility versions, and a master switch. Matching uses the CUA namespace and approval shape for forward tolerance. Only Computer Use tools are auto-approved; other tool approvals, Windows UAC, the lock screen, and operating-system permissions are unchanged."
+  }
+}
